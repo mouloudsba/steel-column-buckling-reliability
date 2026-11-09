@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+results/*.pkl
+results/tables_reliability.txt
+.ipynb_checkpoints/
+.DS_Store

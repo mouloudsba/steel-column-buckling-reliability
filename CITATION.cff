@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated paper and this software."
+title: "Reliability of steel columns under flexural buckling: FORM, closed-form Sobol' indices and GMNIA"
+version: 1.0.0
+license: MIT
+date-released: 2026-12-01
+authors:
+  - family-names: Hamhami
+    given-names: Mouloud
+    affiliation: "Civil and Environmental Engineering Laboratory (LGCE), Djilali Liabes University"
+  - family-names: Elmeiche
+    given-names: Noureddine
+  - family-names: Mechab
+    given-names: Ismail
+  - family-names: Daoud
+    given-names: Sidi Mohammed
+  - family-names: Harrat
+    given-names: Zouaoui R.
+preferred-citation:
+  type: article
+  title: "Reliability-Based Design of Steel Columns Under Buckling: A GMNIA-FORM Coupled Approach"
+  journal: "Mechanics Based Design of Structures and Machines"
+  year: 2026
+  authors:
+    - family-names: Hamhami
+      given-names: Mouloud
+    - family-names: Elmeiche
+      given-names: Noureddine
+    - family-names: Mechab
+      given-names: Ismail
+    - family-names: Daoud
+      given-names: Sidi Mohammed
+    - family-names: Harrat
+      given-names: Zouaoui R.

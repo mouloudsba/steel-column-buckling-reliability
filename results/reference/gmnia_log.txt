@@ -1,0 +1,93 @@
+CONVERGENCE — HEA 200, L = 4 m, e0 = 10.35 mm
+  n_el=  2: N_b =  1170.42 kN
+  n_el=  4: N_b =  1090.33 kN
+  n_el=  8: N_b =  1061.67 kN
+  n_el= 16: N_b =  1054.56 kN
+  n_el= 32: N_b =  1052.76 kN
+  n_f=  4: N_b =  1021.70 kN
+  n_f=  8: N_b =  1047.18 kN
+  n_f= 16: N_b =  1053.41 kN
+  n_f= 24: N_b =  1054.56 kN
+  n_f= 48: N_b =  1055.23 kN
+  n_ip=  3: N_b =  1054.55 kN
+  n_ip=  4: N_b =  1054.59 kN
+  n_ip=  5: N_b =  1054.56 kN
+  n_ip=  7: N_b =  1054.57 kN
+WARNING: CTestNormDispIncr::test() - failed to converge 
+after: 100 iterations  current Norm: 176.606 (max: 1e-08, Norm deltaR: 9.42966e+07)
+AcceleratedNewton::solveCurrentStep() -The ConvergenceTest object failed in test()
+StaticAnalysis::analyze() - the Algorithm failed at step: 0 with domain at load factor 763.843
+WARNING - ForceBeamColumn2d::update - failed to get compatible element forces & deformations for element: 1(dW: << 3.29252e-08)
+WARNING - ForceBeamColumn2d::update - failed to get compatible element forces & deformations for element: 2(dW: << 8.00772e-09)
+WARNING - ForceBeamColumn2d::update - failed to get compatible element forces & deformations for element: 3(dW: << 9.37534e-09)
+WARNING - ForceBeamColumn2d::update - failed to get compatible element forces & deformations for element: 4(dW: << 3.2264e-08)
+WARNING - ForceBeamColumn2d::update - failed to get compatible element forces & deformations for element: 5(dW: << 5.47545e-07)
+WARNING - ForceBeamColumn2d::update - failed to get compatible element forces & deformations for element: 6(dW: << 8.30171e-11)
+WARNING - ForceBeamColumn2d::update - failed to get compatible element forces & deformations for element: 8(dW: << 8.76618e-10)
+WARNING - ForceBeamColumn2d::update - failed to get compatible element forces & deformations for element: 9(dW: << 3.94857e-08)
+WARNING - ForceBeamColumn2d::update - failed to get compatible element forces & deformations for element: 10(dW: << 3.58429e-09)
+WARNING - ForceBeamColumn2d::update - failed to get compatible element forces & deformations for element: 12(dW: << 1.32352e-07)
+WARNING - ForceBeamColumn2d::update - failed to get compatible element forces & deformations for element: 13(dW: << 3.34714e-08)
+WARNING - ForceBeamColumn2d::update - failed to get compatible element forces & deformations for element: 14(dW: << 1.53226e-09)
+WARNING - ForceBeamColumn2d::update - failed to get compatible element forces & deformations for element: 15(dW: << 2.17524e-08)
+WARNING - ForceBeamColumn2d::update - failed to get compatible element forces & deformations for element: 16(dW: << 3.47418e-08)
+Domain::update - domain failed in update
+DisplacementControl::update - model failed to update for new dU
+WARNING AcceleratedNewton::solveCurrentStep() -the Integrator failed in update()
+StaticAnalysis::analyze() - the Algorithm failed at step: 0 with domain at load factor -1.33762e+11
+WARNING - ForceBeamColumn2d::update - failed to get compatible element forces & deformations for element: 5(dW: << 1.97914e-10)
+Domain::update - domain failed in update
+DisplacementControl::update - model failed to update for new dU
+WARNING AcceleratedNewton::solveCurrentStep() -the Integrator failed in update()
+StaticAnalysis::analyze() - the Algorithm failed at step: 0 with domain at load factor -5.92827e+09
+WARNING - ForceBeamColumn2d::update - failed to get compatible element forces & deformations for element: 8(dW: << 5.64163e-11)
+WARNING - ForceBeamColumn2d::update - failed to get compatible element forces & deformations for element: 9(dW: << 1.97002e-08)
+Domain::update - domain failed in update
+DisplacementControl::update - model failed to update for new dU
+WARNING AcceleratedNewton::solveCurrentStep() -the Integrator failed in update()
+StaticAnalysis::analyze() - the Algorithm failed at step: 0 with domain at load factor 1.67682e+10
+WARNING: CTestNormDispIncr::test() - failed to converge 
+after: 100 iterations  current Norm: 10.9355 (max: 1e-08, Norm deltaR: 8.81531e+06)
+AcceleratedNewton::solveCurrentStep() -The ConvergenceTest object failed in test()
+StaticAnalysis::analyze() - the Algorithm failed at step: 0 with domain at load factor 46.6636
+WARNING - ForceBeamColumn2d::update - failed to get compatible element forces & deformations for element: 1(dW: << 2.49131e-07)
+WARNING - ForceBeamColumn2d::update - failed to get compatible element forces & deformations for element: 5(dW: << 1.16802e-06)
+WARNING - ForceBeamColumn2d::update - failed to get compatible element forces & deformations for element: 8(dW: << 8.50481e-06)
+WARNING - ForceBeamColumn2d::update - failed to get compatible element forces & deformations for element: 13(dW: << 6.94446e-07)
+WARNING - ForceBeamColumn2d::update - failed to get compatible element forces & deformations for element: 16(dW: << 1.26548e-07)
+Domain::update - domain failed in update
+DisplacementControl::update - model failed to update for new dU
+WARNING AcceleratedNewton::solveCurrentStep() -the Integrator failed in update()
+StaticAnalysis::analyze() - the Algorithm failed at step: 0 with domain at load factor -4.46788e+13
+  squash check (L=0.5 m, lam=0.131): N/(A fy) = 0.9939 (no RS), 0.9912 (RS)
+HEA 200 (curve c, residual stress 0.5 fy)
+     L    lam  chi_EC3  chi_PR  chi_EQ  chi_PH  EQ/PR  PH/EC3
+   1.5  0.394   0.9004  0.9004  0.9556  0.9080  1.061   1.008
+   2.0  0.526   0.8286  0.8286  0.9051  0.8407  1.092   1.015
+   2.5  0.657   0.7512  0.7512  0.8269  0.7624  1.101   1.015
+   3.0  0.788   0.6695  0.6695  0.7357  0.6725  1.099   1.004
+   3.5  0.920   0.5878  0.5878  0.6413  0.5946  1.091   1.012
+   4.0  1.051   0.5109  0.5109  0.5518  0.5255  1.080   1.028
+   4.5  1.182   0.4423  0.4423  0.4727  0.4626  1.069   1.046
+   5.0  1.314   0.3831  0.3831  0.4058  0.4065  1.059   1.061
+   6.0  1.577   0.2910  0.2910  0.3040  0.3131  1.045   1.076
+   7.0  1.839   0.2262  0.2262  0.2341  0.2438  1.035   1.078
+   8.0  2.102   0.1800  0.1800  0.1852  0.1937  1.029   1.076
+  PH vs EC3: mean +3.8 %, range [+0.4, +7.8] %
+  EQ vs Perry (peak vs first yield): mean +6.9 %, max +10.1 %
+IPE 300 (curve b, residual stress 0.3 fy)
+     L    lam  chi_EC3  chi_PR  chi_EQ  chi_PH  EQ/PR  PH/EC3
+   1.0  0.391   0.9297  0.9297  0.9748  0.9419  1.048   1.013
+   1.5  0.586   0.8440  0.8440  0.9159  0.8698  1.085   1.031
+   2.0  0.781   0.7358  0.7358  0.7944  0.7402  1.080   1.006
+   2.5  0.977   0.6118  0.6118  0.6529  0.6207  1.067   1.014
+   3.0  1.172   0.4935  0.4935  0.5189  0.5096  1.052   1.033
+   3.5  1.367   0.3957  0.3957  0.4113  0.4126  1.039   1.043
+   4.0  1.563   0.3201  0.3201  0.3299  0.3349  1.031   1.046
+   4.5  1.758   0.2625  0.2625  0.2691  0.2744  1.025   1.045
+   5.0  1.954   0.2184  0.2184  0.2230  0.2279  1.021   1.044
+   6.0  2.344   0.1572  0.1572  0.1597  0.1634  1.016   1.040
+  PH vs EC3: mean +3.1 %, range [+0.6, +4.6] %
+  EQ vs Perry (peak vs first yield): mean +4.6 %, max +8.5 %
+Done in 29 s
+done

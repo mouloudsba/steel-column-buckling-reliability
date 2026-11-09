@@ -56,7 +56,7 @@ steel-column-buckling-reliability/
 Python ≥ 3.10.
 
 ```bash
-git clone https://github.com/<user>/steel-column-buckling-reliability.git
+git clone https://github.com/mouloudsba/steel-column-buckling-reliability.git
 cd steel-column-buckling-reliability
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r requirements.txt

@@ -7,8 +7,8 @@ Code accompanying the paper
 > *Mechanics Based Design of Structures and Machines* (2026). DOI: _to be added_
 
 The scripts reproduce every table and figure of the paper: the stochastic model (Table 1), the
-reliability and sensitivity results (Tables 2–5, Figures 2–6, 9, 10, S1) and the GMNIA analyses
-in OpenSees (Table 6, Figures 7, 8, S2).
+reliability and sensitivity results (Tables 2–5, Figures 2–6, 10, 11, S1) and the GMNIA analyses
+in OpenSees (Table 6, Figures 7–9, S2).
 
 ## Contents
 
@@ -17,9 +17,9 @@ steel-column-buckling-reliability/
 ├── src/
 │   └── column_reliability.py   # probabilistic model, limit state, FORM, Sobol' indices, MC, IS
 ├── scripts/
-│   ├── run_reliability.py      # Tables 1–5, data of Figs 2–6, 9, 10, S1   -> results/results.pkl
-│   ├── run_gmnia.py            # GMNIA (OpenSeesPy), Table 6, Figs 7, 8, S2 -> results/gmnia_results.pkl
-│   └── make_figures.py         # Figures 1–10, S1, S2 (PNG 300 dpi + SVG)   -> figures/
+│   ├── run_reliability.py      # Tables 1–5, data of Figs 2–6, 10, 11, S1  -> results/results.pkl
+│   ├── run_gmnia.py            # GMNIA (OpenSeesPy), Table 6, Figs 7–9, S2 -> results/gmnia_results.pkl
+│   └── make_figures.py         # Figures 1–11, S1, S2 (PNG 300 dpi + SVG)   -> figures/
 ├── results/
 │   └── reference/              # outputs of the runs used in the paper (text logs)
 ├── figures/                    # figures as published
@@ -40,23 +40,27 @@ steel-column-buckling-reliability/
 * **Stochastic model**: 12 independent variables after JCSS (2001) and Holický (2009); imposed load
   as the 50-year maximum (Gumbel). Columns are designed to EN 1993-1-1 at full utilisation
   (`1.35 Gk + 1.5 Qk = Nb,Rd`, `γM1 = 1.0`); target `β = 3.8` (EN 1990, RC2).
-* **Reliability**: FORM (SLSQP, six starting points), importance sampling at the design point,
-  crude Monte Carlo with Wilson intervals.
+* **Reliability**: FORM (SLSQP, six starting points; Hasofer–Lind index), importance sampling at the
+  design point, crude Monte Carlo with Wilson intervals. Because the imposed load is Gumbel-distributed,
+  failure probabilities are reported from importance sampling / Monte Carlo for every design case and
+  compared with the target `pF,t = Φ(−3.8) = 7.2e-5`.
 * **Sensitivity**: closed-form first-order, total-effect and second-order Sobol' indices of the
   failure indicator from the FORM design point (Papaioannou & Straub, 2025), exact for the linearised
   limit state; verified with Monte Carlo pick-freeze estimators (Saltelli et al., 2010 for first
   order; Jansen, 1999 for total effect) and bootstrap confidence intervals.
 * **GMNIA**: 2-D OpenSeesPy model, `forceBeamColumn` (Gauss–Lobatto, 5 points), corotational
-  transformation, fibre section with root fillets, Steel01; equivalent bow (calibration check) and
-  L/1000 bow + ECCS residual stresses (independent validation); mesh, fibre and integration-point
-  convergence study.
+  transformation, fibre section with root fillets, Steel01 (bilinear, linear kinematic hardening,
+  b = 0.001, no isotropic hardening); equivalent bow (calibration check), L/1000 bow without and with
+  ECCS residual stresses (effect of residual stresses; independent validation), residual-stress
+  amplitude study, failure mode (deformed shape and fibre stresses at and after the peak load);
+  mesh, fibre and integration-point convergence study.
 
 ## Installation
 
 Python ≥ 3.10.
 
 ```bash
-git clone https://github.com/mouloudsba/steel-column-buckling-reliability.git
+git clone https://github.com/<user>/steel-column-buckling-reliability.git
 cd steel-column-buckling-reliability
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
@@ -72,7 +76,7 @@ Run from the repository root:
 
 ```bash
 python scripts/run_reliability.py   # ~15 min (Monte Carlo up to 4×10^6 samples)
-python scripts/run_gmnia.py         # a few minutes
+python scripts/run_gmnia.py         # about 1 min
 python scripts/make_figures.py      # needs the two .pkl files in results/
 ```
 
@@ -101,7 +105,10 @@ print(col.lb, col.mu_e0, res["beta"])  # 1.051, 0.01035 m, 3.159
 | Total effect: Q, e0, θR = θE, fy | 0.98, 0.71, 0.39, 0.34 |
 | Largest pair index (e0, Q), closed form / MC | 0.173 / 0.155 |
 | β of EC3-designed columns, λ̄ = 0.26–2.34 (IS) | 3.09–3.43 |
+| pF of EC3-designed columns (IS) / target | 3.1e-4 – 1.0e-3 / 7.2e-5 |
+| pF,IS / pF,FORM (all designed columns) | 1.07–1.22 |
 | GMNIA (L/1000 + ECCS RS) above EC3 curve | +0.4 to +7.8 % (HEA 200), +0.6 to +4.6 % (IPE 300) |
+| Effect of ECCS residual stresses on GMNIA resistance | −6.5 to −22.1 % (HEA 200), −3.1 to −12.6 % (IPE 300) |
 
 ## Citation
 

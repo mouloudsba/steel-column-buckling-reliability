@@ -1,10 +1,10 @@
-# Reliability of steel columns under flexural buckling — FORM, closed-form Sobol' indices and GMNIA
+# Reliability-Based Assessment of Steel Columns Under Buckling: Closed-Form FORM Sensitivity Indices and GMNIA Validation
 
 Code accompanying the paper
 
 > M. Hamhami, N. Elmeiche, I. Mechab, S. M. Daoud, Z. R. Harrat.
-> **Reliability-Based Design of Steel Columns Under Buckling: A GMNIA-FORM Coupled Approach.**
-> *Mechanics Based Design of Structures and Machines* (2026). DOI: _to be added_
+> **Reliability-Based Assessment of Steel Columns Under Buckling: Closed-Form FORM Sensitivity Indices and GMNIA Validation.**
+> *Mechanics Based Design of Structures and Machines* (2026). DOI: (https://doi.org/10.1080/15397734.2026.2780764)
 
 The scripts reproduce every table and figure of the paper: the stochastic model (Table 1), the
 reliability and sensitivity results (Tables 2–5, Figures 2–6, 10, 11, S1) and the GMNIA analyses

@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the associated paper and this software."
-title: "Reliability of steel columns under flexural buckling: FORM, closed-form Sobol' indices and GMNIA"
+title: "Reliability-Based Assessment of Steel Columns Under Buckling: Closed-Form FORM Sensitivity Indices and GMNIA Validation"
 version: 1.0.0
 license: MIT
 date-released: 2026-12-01
@@ -18,7 +18,7 @@ authors:
     given-names: Zouaoui R.
 preferred-citation:
   type: article
-  title: "Reliability-Based Design of Steel Columns Under Buckling: A GMNIA-FORM Coupled Approach"
+  title: "Reliability-Based Assessment of Steel Columns Under Buckling: Closed-Form FORM Sensitivity Indices and GMNIA Validation"
   journal: "Mechanics Based Design of Structures and Machines"
   year: 2026
   authors:
